@@ -1,0 +1,131 @@
+Purpose
+This report provides an in-depth analysis of Arsenal’s football performance over the period from 2013 to 2025. It aims to offer a structured understanding of performance trends, home and away statistics, opponent outcomes, and fixture results. The findings are intended to support data-driven decisions and strategic planning for improved team performance.
+
+Outline
+
+Introduction
+Story of Data
+Data Splitting and Preprocessing
+Pre-Analysis
+In-Analysis
+Post-Analysis and Insights
+Data Visualizations & Charts
+Recommendations and Observations
+Conclusion
+References & Appendices
+
+1. Introduction
+Objective of the Project
+The primary objective of this project is to evaluate Arsenal’s match performance across home and away fixtures, identify win rate trends, analyze key opponent outcomes, and highlight high and low performing seasons. The analysis provides actionable insights for better decision-making in future campaigns.
+Problem Being Addressed
+Football clubs require accurate performance metrics to make tactical and strategic decisions. This analysis addresses the need to understand fluctuating win rates, home vs away performance differences, and trends in match outcomes over time.
+Key Datasets and Methodologies
+The dataset consists of match fixtures, opponent information, match outcomes (win, draw, loss), and seasonal performance from 2013 to 2025. Microsoft Excel was used for data analysis — including Pivot Tables, charts, filtering, and summary statistics.
+
+3. Story of Data
+Data Source
+The dataset was derived from internal performance tracking records and historical match statistics. This includes fixture logs, opponent data, and match outcomes.
+Data Collection Process
+The data was collected from structured match records, aggregated season-by-season. It includes both home and away fixtures and covers all competitions in which Arsenal participated.
+Data Structure
+Each row in the dataset represents an individual match fixture. Columns include variables such as Season, Home/Away, Opponent, Match Outcome, and Yearly Win Rate, Shots On Targets, Goals, Possession, Shots, G/As, Pass Accuracy amongst others.
+
+Important Features and Their Significance
+Season: Identifies the year of the match.
+Home/Away: Distinguishes between home and away performance.
+Opponent: Key to identifying most challenging teams.
+Match Outcome: Reflects whether the game was a win, loss, or draw.
+Win Rate: Provides insight into overall performance per year.
+
+Data Limitations or Biases
+Some potential limitations include missing context for friendly matches, match postponements, or incomplete records for specific years. Additionally, external variables such as injuries or transfers are not captured.
+
+4. Data Splitting and Preprocessing
+Data Cleaning
+Duplicates were removed, and columns were standardized to ensure data consistency. Typographical errors were corrected, and data types were verified for analysis.
+Handling Missing Values
+Missing values were addressed using Excel’s functions such as filtering, and manual validation.
+Data Transformations
+New variables such as Win Rate per Year and Home/Away performance ratios were created to support deeper insights.
+Data Splitting
+The dependent variable is Match Outcome (Win, Loss, Draw), Goals, Official Results, and Last 5 Win Rate, while independent variables include Matches (Home/Away), Opponent, and Season and Date.
+Industry Context
+The football industry relies heavily on match performance analytics for decision-making. Clubs analyze historical match data to improve tactical planning and optimize strategies.
+Stakeholders
+Key stakeholders include club management, coaching staff, analysts, and fans.
+Value to the Industry
+This type of analysis helps improve tactical approaches, enhances fan engagement, and supports long-term performance planning.
+
+5. Pre-Analysis
+Identifying Key Trends
+Early exploration revealed several key patterns:
+— Highest win rate recorded in 2015.
+— Top opponent faced most frequently was Chelsea.
+— Most frequent match outcome was Win.
+
+Potential Corrections
+— Home fixtures consistently outperformed away fixtures.
+
+6. In-Analysis
+Detailed analysis using Pivot Tables and filters highlighted performance consistency across home fixtures. Unconfirmed insights suggested a potential performance drop in away fixtures during 2025.
+
+Fixtures outcome by count
+Observation: More Wins at home compared to away matches. More losses and Draws away compared to Home matches.
+
+Insight: Strong home advantage — Arsenal are far more dominant at the Emirates, turning nearly 7 of every 10 home games into wins.
+
+Top 10 opponents
+Observation: Chelsea emerged as the most frequent opponent, indicating one of Arsenal’s key rivalries.
+
+Insight: Arsenal’s performance against these high-frequency, high-quality opponents is critical to league standing and fan sentiment.
+
+Last5 win rate over the years
+Observation: 2015 gives the highest rate at 43.2, 2013 holds the lowest win rate at 18.01.
+
+Insight: Instead of fluctuating between highs and lows, stability at a higher average win rate would reflect true long-term success.
+
+7. Post-Analysis and Insights
+Key findings: include a declining win rate in 2025 (11.6%) compared to a peak of 43.2% in 2015. Home performance remains significantly higher than away performance.
+
+8. Data Visualizations & Charts
+The dashboard illustrates home and away fixtures, win rate trends from 2013–2025, opponent frequency, and outcome distributions. Charts clearly show the performance peak in 2015 and the decline by 2025.
+Column chart — Home/Away Fixtures Outcome
+Pie chart — Home/Away Fixtures Stats
+Line chart — Last5 Win Rate in 13 Years
+Bar chart — Top 10 Opponents Through The Seasons
+Each visualization helps stakeholders visually understand performance, profitability, and club’s improvement patterns.
+
+9. Recommendations and Observations
+Strengthen Away Game Tactics
+- Improve defensive structure and counter-attacking strategy for away matches.
+- Prioritize clean sheets to reduce pressure on attack.
+Opponent-Specific Game Plans
+- Develop tailored strategies against top clubs like Chelsea and Manchester City.
+- Utilize data-driven match preparation to close performance gaps.
+Leverage Seasonal Peaks
+- Build momentum during high-performing months (September & May) to boost overall standings.
+- Optimize training cycles to align with these strong periods.
+Balance Possession with Efficiency
+- Focus on converting possession into high-quality chances and goals.
+- Encourage vertical play and faster transitions.
+Maximize Home Advantage
+- Sustain dominant performances at home through tactical consistency.
+- Use crowd support and familiar ground as a psychological edge.
+Squad Rotation and Depth Planning
+- Prepare for challenging away fixtures and top-tier opponents through smart rotation.
+- Ensure key players are available and fresh for critical matches.
+10. Conclusion
+This analysis provides a comprehensive view of Arsenal’s performance from 2013 to 2025. While the club showed strong home performance, away fixtures represent a clear improvement opportunity.
+
+Future research should integrate player statistics, opposition analysis, and tactical data for a more complete performance model.
+
+10. References & Appendices
+
+Dataset Source: Arsenal performance dataset
+
+Analysis Tool: Microsoft Excel (Pivot Tables, Charts, Formulas)
+
+
+
+
+
